@@ -1,0 +1,4 @@
+# Shows the "Sponsor" button on every public UverseLabs repository.
+# The GitHub Sponsors profile for UverseLabs must be approved first:
+# https://github.com/sponsors/UverseLabs
+github: [UverseLabs]
