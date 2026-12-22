@@ -8,9 +8,15 @@ Android. Website: [uverse.dev](https://uverse.dev)
 
 **[Crater](https://crater.uverse.dev)** is the geometry engine behind
 Uverse: mesh Booleans, queries, repair, remeshing, registration and more on
-the CPU, on GPUs and in the browser. Its source is being prepared for release
-under the MIT license. Docs and benchmarks:
-[crater.uverse.dev](https://crater.uverse.dev)
+the CPU, on GPUs and in the browser. Open source under the MIT license.
+
+```sh
+cargo add crater-mesh
+```
+
+[Source](https://github.com/UverseLabs/crater) ·
+[Docs and benchmarks](https://crater.uverse.dev) ·
+[Free tools and editor](https://crater.uverse.dev/tools/)
 
 Follow along: [X](https://x.com/uverse_dev) ·
 [Bluesky](https://bsky.app/profile/uverse.dev) ·
